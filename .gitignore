@@ -15,3 +15,6 @@ desktop.ini
 # 编辑器
 .vscode/
 .idea/
+port/**/state/
+port/**/state.json
+port/**/*.log

@@ -203,3 +203,9 @@ node tools/run_prompt_bank.mjs --compare baseline.json --score new.jsonl # 回�
 **交流**：QQ 群 `1137891884` · AI技术交流论坛 [openorigin.link](https://openorigin.link/)
 
 **免责声明**：本项目按"现状"提供，作者不对使用本工具造成的任何损失或损害承担责任。
+
+---
+
+## 多宿主移植（pi / codex / claude-code）
+
+模型侧能力已移植到 pi / codex / claude-code：见 [`port/`](./port/README.md)。上游资产在 `port/` 下与根目录逐字节一致（含原产防篡签），hooks 与 pi 扩展均为新增层；L1 宿主清洗属 DSH 专有未移植。安装：`port/scripts/install.sh`（或 `.ps1`）。
